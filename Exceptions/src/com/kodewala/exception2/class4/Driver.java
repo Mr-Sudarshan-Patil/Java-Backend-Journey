@@ -6,7 +6,7 @@ public class Driver {
 		System.out.println("Main Strat");
 		PaymentMgmt p = new PaymentMgmt();
 		try {
-			p.doPayment("43823823", 2000);			
+			p.doPayment("43823823", null);			
 		}catch(Exception e) {
 			e.printStackTrace();
 		}
