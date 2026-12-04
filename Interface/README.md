@@ -16,7 +16,7 @@ Topics: Interface, default / static / private methods, Functional Interface, Lam
 9. [Java 8: static method](#9-java-8-static-method)
 10. [Java 9: private method](#10-java-9-private-method)
 11. [Types of interface](#11-types-of-interface)
-12. [Functional Interface](#12-functional-interface)
+12. [Functional Interface (Java 8)](#12-functional-interface)
 13. [Lambda Expression](#13-lambda-expression)
 14. [Marker Interface](#14-marker-interface)
 15. [Cloning](#15-cloning)
