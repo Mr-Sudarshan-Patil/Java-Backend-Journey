@@ -8,7 +8,7 @@ public class HashSetExp9 {
 		int[] arr = {10, 20, 30, 40, 20, 50,50};
 
         HashSet<Integer> set = new HashSet<>();
-        
+      
         for(int num: arr) {
         		if(set.add(num)) {
         			System.out.println("Uniqe added: " + num);

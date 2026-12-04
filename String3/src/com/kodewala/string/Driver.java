@@ -12,11 +12,11 @@ public class Driver {
 //		String s1 = x + "va";
 //		String s2 = "Java";
 //		System.out.println(s1 == s2);
-//		
-//		String s1 = new String("Spring");
-//		String s2 = s1.intern();
-//		System.out.println(s1 == s2);
-//		System.out.println(s2 == "Spring");
+		
+		String s1 = new String("Spring");
+		String s2 = s1.intern();
+		System.out.println(s1 == s2);
+		System.out.println(s2 == "Spring");
 		
 //		String s2 = new String("java");
 //		s2.intern();

@@ -32,7 +32,7 @@ public class HashSetExp3 {
 		name.add("Sudarshan"); // -502593131 // 14
 		name.add("Sagar"); // 79644074 //5
 
-		int a = -502593131;
+		int a = -502593131; // hash (a) & 16-1 => a&15
 		int b = 79644074;
 
 		// befor java 8 calculate with this method

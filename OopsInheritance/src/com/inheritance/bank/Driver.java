@@ -4,7 +4,7 @@ public class Driver {
 
 	public static void main(String[] args) {
 		SavingAccount newA = new SavingAccount();
-		newA.openSavingAccount("Sudarshan", "Btm banglore", "Type");
+		newA.openSavingAccount("Sudarshan", "Btm banglore", "savingAccount");
 
 	}
 

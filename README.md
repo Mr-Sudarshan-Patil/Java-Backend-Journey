@@ -5,6 +5,18 @@ Hi! This repository is my daily learning log while I learn **Java** and backend 
 ---
 # [All Test Questions](Exams/README.md)
 ---
+# Index
+
+
+# [How Java Memory Works with Primitive and Non-Primitive Types](Java%20Memory%20%28Stack%20Or%20Heap%29/README.md)
+# [Static vs Dynamic](static-vs-dynamic/static.md)
+# [Understanding of JIT and Interpreter with full Architecture](Understanding%20Of%20JIT/README.md)
+---
+# [Command-Line Arguments](Day%204/Day4-Java-Command-Line.md)
+---
+# [Collection](Collections/Readme.md) 
+
+---
 ## 🗓️ Java Basics
 
 I learned why Java is used so widely in the industry:
@@ -69,15 +81,6 @@ As a practice example, I created an **`Account`** class to represent customer de
 I wrote a small program combining all these concepts together, instead of just reading the theory — this made it much easier to understand.
 
 ---
-
-# [How Java Memory Works with Primitive and Non-Primitive Types](Java%20Memory%20%28Stack%20Or%20Heap%29/README.md)
-# [Static vs Dynamic](static-vs-dynamic/static.md)
-# [Understanding of JIT and Interpreter with full Architecture](Understanding%20Of%20JIT/README.md)
----
-# [Command-Line Arguments](Day%204/Day4-Java-Command-Line.md)
-
----
-# Java Data Types
 
 Today I learned about **Data Types**, their **range**, **bits**, **bytes**, **default values**, **local variables**, **class/static variables**, and **wrapper classes** in Java.
 
