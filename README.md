@@ -2,22 +2,48 @@
 
 Hi! This repository is my daily learning log while I learn **Java** and backend development, under the mentorship of [Suresh Bishnoi](https://www.linkedin.com/in/bishnoisuresh/) Sir.
 
+## 📑 Table of Contents
+
+- [Java Basics](#java-basics)
+  - [How Java Works Internally](#how-java-works-internally)
+  - [Structure and Flow of a Java Program](#structure-and-flow-of-a-java-program)
+- [Java Data Types](#java-data-types)
+- [Java Variables](#java-variables)
+- [Java Methods](#java-methods)
+- [Java Constructors and Inheritance](#java-constructors-and-inheritance)
+- [Java Constructors — Extended Notes and Practice](#java-constructors--extended-notes-and-practice)
+- [Debugging in Eclipse](#debugging-in-eclipse-java)
+- [Control Flow](#control-flow-if-else-else-if)
+- [Arrays and Loops](#arrays-and-loops)
+- [Git, GitHub, and the switch Statement](#java-notes-git--github-and-the-switch-statement)
+- [Java String Notes](#java-string-notes-5-days-with-heap-scp-and-stack-diagrams)
+- [All Test Questions](#all-test-questions)
+- [Additional Topic Resources](#additional-topic-resources)
+
 ---
-# [All Test Questions](Exams/README.md)
----
-# Index
 
 
-# [How Java Memory Works with Primitive and Non-Primitive Types](Java%20Memory%20%28Stack%20Or%20Heap%29/README.md)
-# [Static vs Dynamic](static-vs-dynamic/static.md)
-# [Understanding of JIT and Interpreter with full Architecture](Understanding%20Of%20JIT/README.md)
 ---
-# [Command-Line Arguments](Day%204/Day4-Java-Command-Line.md)
+## All Test Questions
+
+### [View All Test Questions](Exams/README.md)
 ---
-# [Collection](Collections/Readme.md) 
+
+## Additional Topic Resources
+
+
+- [How Java Memory Works with Primitive and Non-Primitive Types](Java%20Memory%20%28Stack%20Or%20Heap%29/README.md)
+- [Static vs Dynamic](static-vs-dynamic/static.md)
+- [Understanding of JIT and Interpreter with Full Architecture](Understanding%20Of%20JIT/README.md)
+- [Command-Line Arguments](Day%204/Day4-Java-Command-Line.md)
+- [Interface](Interface/README.md)
+- [Collection](Collections/Readme.md)
+
 
 ---
-## 🗓️ Java Basics
+
+
+## Java Basics
 
 I learned why Java is used so widely in the industry:
 
@@ -34,7 +60,7 @@ I also wrote and successfully **compiled my first Java program**. Our instructor
 
 ---
 
-## 🗓️  How Java Works Internally
+### How Java Works Internally
 
 Today I learned the **full execution flow** of a Java program:
 
@@ -54,23 +80,23 @@ I'm also uploading all my practice code to GitHub every day to stay consistent �
 
 ---
 
-## 🗓️  Structure and Flow of a Java Program
+### Structure and Flow of a Java Program
 
 Today I focused on understanding the **basic structure** of a Java program, especially the `main()` method.
 
-### 🚪 The "Entry Point" Idea
+#### 🚪 The "Entry Point" Idea
 Just like a house needs a door to enter, a Java program needs the **`main()`** method as the entry point — this is where the JVM starts running the code.
 
 ![Main Method Entry Point](assets/Day3.jpg)
 
-### 🛠️ Basic Development Flow
+#### 🛠️ Basic Development Flow
 ```
 Requirement Understanding → Design → Development → Build (Compile) → Execute / Run & Test
 ```
 
 As a practice example, I created an **`Account`** class to represent customer details (like in an SBI Net Banking example) and printed that information using Java.
 
-### 🔑 New Concepts I Learned Today
+#### 🔑 New Concepts I Learned Today
 - `public`, `private`, and `default` (access modifiers — who can use the code)
 - **Identifiers** (the names we give to classes, methods, variables)
 - `static` keyword (belongs to the class, not to a single object)
@@ -82,11 +108,12 @@ I wrote a small program combining all these concepts together, instead of just r
 
 ---
 
+## Java Data Types
 Today I learned about **Data Types**, their **range**, **bits**, **bytes**, **default values**, **local variables**, **class/static variables**, and **wrapper classes** in Java.
 
 ---
 
-## 1. What is a Data Type?
+### 1. What is a Data Type?
 
 A **data type** tells Java what type of value a variable can store.
 
@@ -106,7 +133,7 @@ Simple definition:
 
 ---
 
-## 2. Java Primitive Data Types
+### 2. Java Primitive Data Types
 
 Java has **8 primitive data types**:
 
@@ -121,7 +148,7 @@ char
 boolean
 ```
 
-### Data Type, Bits, Bytes and Range
+#### Data Type, Bits, Bytes and Range
 
 | Data Type | Bits | Bytes | Range / Values | Default Value |
 |---|---:|---:|---|---|
@@ -134,7 +161,7 @@ boolean
 | `char` | 16 | 2 | 0 to 65,535 | `\u0000` |
 | `boolean` | Not fixed by Java | JVM-dependent | `true` / `false` | `false` |
 
-### Easy way to remember
+#### Easy way to remember
 
 ```text
 byte    →  8 bits  → 1 byte
@@ -151,7 +178,7 @@ boolean → true / false
 
 ---
 
-## 3. byte Range Example
+### 3. byte Range Example
 
 The range of `byte` is:
 
@@ -188,7 +215,7 @@ incompatible types: possible lossy conversion from int to byte
 
 ---
 
-## 4. Class/Static Variable
+### 4. Class/Static Variable
 
 In simple language, we can call a variable declared outside a method a **global variable**.
 
@@ -232,7 +259,7 @@ char    → \u0000
 
 ---
 
-## 5. Local Variable
+### 5. Local Variable
 
 A local variable is declared inside a method, constructor, or block.
 
@@ -256,7 +283,7 @@ Output:
 2000
 ```
 
-### Important Point
+#### Important Point
 
 Local variables **do not get default values**.
 
@@ -289,11 +316,11 @@ Local Variable        → must be initialized before use
 
 ---
 
-## 6. Wrapper Classes
+### 6. Wrapper Classes
 
 A **wrapper class** is a class that represents a primitive data type as an object.
 
-### Primitive → Wrapper Class
+#### Primitive → Wrapper Class
 
 ```text
 byte    → Byte
@@ -306,7 +333,7 @@ char    → Character
 boolean → Boolean
 ```
 
-### Simple Example
+#### Simple Example
 
 ```java
 public class DataType
@@ -342,7 +369,7 @@ Integer → wrapper class
 
 ---
 
-## 7. Float and Integer Example
+### 7. Float and Integer Example
 
 ```java
 public class DataType
@@ -389,11 +416,11 @@ Integer → wrapper class
 
 ---
 
-## 8. Autoboxing and Unboxing
+### 8. Autoboxing and Unboxing
 
 Java can automatically convert between primitive values and wrapper objects.
 
-### Autoboxing
+#### Autoboxing
 
 Primitive → Wrapper object
 
@@ -404,7 +431,7 @@ Integer number = num;
 
 This is called **autoboxing**.
 
-### Unboxing
+#### Unboxing
 
 Wrapper object → Primitive
 
@@ -417,7 +444,7 @@ This is called **unboxing**.
 
 ---
 
-# Today's Important Points
+### Today's Important Points
 
 - **Data type** tells Java what type of value a variable can store.
 - Java has **8 primitive data types**.
@@ -436,9 +463,9 @@ This is called **unboxing**.
 
 ---
 
-# Java Variables 
+## Java Variables
 
-## What is a variable?
+### What is a variable?
 
 Variable is a container to hold some information.
 
@@ -452,7 +479,7 @@ Here `balance` is name of container, `int` is type, `200` is value stored in it.
 
 ---
 
-## Three types of variable
+### Three types of variable
 
 There are three type of variable in Java:
 
@@ -473,7 +500,7 @@ Instance   Static   Local
 
 ---
 
-## 1. Instance Variable
+### 1. Instance Variable
 
 - Belongs to object, not to class.
 - Every object create his own copy of it.
@@ -515,7 +542,7 @@ System.out.println(acc.accountBalance);
 
 ---
 
-## 2. Static Variable
+### 2. Static Variable
 
 - Belongs to class, not to object.
 - Shared by entire class, but used within the boundary of that class.
@@ -566,7 +593,7 @@ acc.doNothing(); // need object to call
 
 ---
 
-## 3. Local Variable
+### 3. Local Variable
 
 - Declared inside a method or block.
 - Only accessible inside that method/block. Cannot be used outside it.
@@ -604,7 +631,7 @@ localCheck() { }   <-- cannot see "amount"
 
 ---
 
-## Quick comparison table
+### Quick comparison table
 
 | Type     | Belongs to | Copy per object? | Default value if not set | Access without object? |
 |----------|-----------|-------------------|---------------------------|--------------------------|
@@ -614,7 +641,7 @@ localCheck() { }   <-- cannot see "amount"
 
 ---
 
-## One more example - calling static method from main
+### One more example - calling static method from main
 
 ```java
 public static void main(String args[])
@@ -637,11 +664,11 @@ static method/variable   -->  call using ClassName
 instance method/variable -->  call using object (new ClassName())
 ```
 ---
-# Java Methods
+## Java Methods
 
 Simple notes from the Java session, with the unrelated classroom conversation removed.
 
-## 1. What is a Method?
+### 1. What is a Method?
 
 A **method** is a block of code used to perform a specific task.
 
@@ -651,7 +678,7 @@ void printMessage() {
 }
 ```
 
-### Why use methods?
+#### Why use methods?
 
 - Organize code
 - Reuse code
@@ -662,7 +689,7 @@ void printMessage() {
 
 ---
 
-## 2. Basic Method Structure
+### 2. Basic Method Structure
 
 ```java
 returnType methodName(parameters) {
@@ -686,7 +713,7 @@ boolean doTransaction(int amount,
 }
 ```
 
-### Parts of a Method
+#### Parts of a Method
 
 ```text
 boolean              → return type
@@ -700,7 +727,7 @@ return true          → return value
 
 ---
 
-## 3. Parameters
+### 3. Parameters
 
 **Parameters** are inputs received by a method.
 
@@ -726,11 +753,11 @@ add(10, 20);
 
 ---
 
-## 4. Return Type
+### 4. Return Type
 
 The return type tells what type of value the method returns.
 
-### `int`
+#### `int`
 
 ```java
 int add(int a, int b) {
@@ -738,7 +765,7 @@ int add(int a, int b) {
 }
 ```
 
-### `boolean`
+#### `boolean`
 
 ```java
 boolean isValid(int age) {
@@ -746,7 +773,7 @@ boolean isValid(int age) {
 }
 ```
 
-### `void`
+#### `void`
 
 If the method does not return a value:
 
@@ -758,9 +785,9 @@ void printMessage() {
 
 ---
 
-## 5. Calling a Method
+### 5. Calling a Method
 
-### Static Method
+#### Static Method
 
 A `static` method belongs to the class.
 
@@ -776,7 +803,7 @@ Example:
 MathOperations.add(10, 20);
 ```
 
-### Non-Static Method
+#### Non-Static Method
 
 A non-static method belongs to an object.
 
@@ -797,7 +824,7 @@ non-static → object
 
 ---
 
-## 6. Method Reusability
+### 6. Method Reusability
 
 A major benefit of methods is **code reuse**.
 
@@ -829,7 +856,7 @@ The same method is reused with different inputs.
 
 ---
 
-## 7. Method Execution Flow
+### 7. Method Execution Flow
 
 Java starts execution from `main()`.
 
@@ -860,7 +887,7 @@ public static void main(String[] args) {
 
 ---
 
-## 8. Example: Fund Transfer
+### 8. Example: Fund Transfer
 
 A fund-transfer method may require:
 
@@ -903,9 +930,9 @@ Total money remains:
 
 ---
 
-## 9. Method Types
+### 9. Method Types
 
-### Inbuilt Methods
+#### Inbuilt Methods
 
 Methods already provided by Java/classes.
 
@@ -916,7 +943,7 @@ System.out.println();
 Integer.parseInt();
 ```
 
-### User-Defined Methods
+#### User-Defined Methods
 
 Methods created by the developer.
 
@@ -928,7 +955,7 @@ int add(int a, int b) {
 
 ---
 
-## 10. Naming Convention
+### 10. Naming Convention
 
 Use **camelCase** for method and variable names.
 
@@ -952,7 +979,7 @@ Use meaningful names that describe what the method does.
 
 ---
 
-## 11. Single Responsibility Principle
+### 11. Single Responsibility Principle
 
 A class should have **one main responsibility**.
 
@@ -976,7 +1003,7 @@ Fund transfer
 
 Keep related functionality together.
 
-### Simple Rule
+#### Simple Rule
 
 ```text
 One class → One main responsibility
@@ -984,7 +1011,7 @@ One class → One main responsibility
 
 ---
 
-# Quick Revision
+### Quick Revision
 
 ```text
 Method
@@ -1024,7 +1051,7 @@ Single Responsibility
 → One class should have one main responsibility
 ```
 
-## Practice
+### Practice
 
 Create methods for:
 
@@ -1037,18 +1064,18 @@ Create methods for:
 
 ---
 
-# Java Constructors & Inheritance
+## Java Constructors and Inheritance
 
 Simple notes from today's Java session.  
 Only the important technical concepts are included.
 
 ---
 
-## 1. Constructor
+### 1. Constructor
 
 A **constructor** is used to initialize an object.
 
-### Rules
+#### Rules
 
 - Constructor name must be the same as the class name.
 - It has **no return type**.
@@ -1069,7 +1096,7 @@ class User {
 
 ---
 
-## 2. Default Constructor
+### 2. Default Constructor
 
 A constructor without parameters:
 
@@ -1084,7 +1111,7 @@ If you create your own parameterized constructor, Java does **not** automaticall
 
 ---
 
-## 3. Parameterized Constructor
+### 3. Parameterized Constructor
 
 A constructor that receives values:
 
@@ -1103,7 +1130,7 @@ User u = new User("Sudarshan", "India");
 
 ---
 
-## 4. `this`
+### 4. `this`
 
 `this` refers to the **current object**.
 
@@ -1120,7 +1147,7 @@ name      → constructor parameter
 
 ---
 
-## 5. `this()`
+### 5. `this()`
 
 `this()` calls another constructor of the **same class**.
 
@@ -1141,7 +1168,7 @@ class User {
 }
 ```
 
-### Flow
+#### Flow
 
 ```text
 User()
@@ -1151,13 +1178,13 @@ this("Sudarshan", 27)
 User(String, int)
 ```
 
-### Rule
+#### Rule
 
 `this()` must be the **first statement** inside the constructor.
 
 ---
 
-## 6. Inheritance
+### 6. Inheritance
 
 Inheritance allows a child class to inherit from a parent class.
 
@@ -1179,7 +1206,7 @@ ElectronicProduct
 
 ---
 
-## 7. `super()`
+### 7. `super()`
 
 `super()` calls the constructor of the **parent class**.
 
@@ -1199,7 +1226,7 @@ class ElectronicProduct extends Product {
 }
 ```
 
-### Remember
+#### Remember
 
 ```text
 this()  → same class constructor
@@ -1210,7 +1237,7 @@ super() → parent class constructor
 
 ---
 
-## 8. Common + Specific Fields
+### 8. Common + Specific Fields
 
 A parent class should contain fields common to all products.
 
@@ -1257,13 +1284,13 @@ class ElectronicProduct extends Product {
 }
 ```
 
-### Benefit
+#### Benefit
 
 `super()` avoids repeating the parent initialization code.
 
 ---
 
-## 9. Constructor Chaining
+### 9. Constructor Chaining
 
 **Constructor chaining** means one constructor calls another constructor.
 
@@ -1282,7 +1309,7 @@ must be first statement
 
 ---
 
-## 10. Constructor Cannot Update an Existing Object
+### 10. Constructor Cannot Update an Existing Object
 
 A constructor is used when creating an object.
 
@@ -1296,7 +1323,7 @@ For updating an existing object, use a method/setter.
 
 ---
 
-## 11. Calling a Parent Method
+### 11. Calling a Parent Method
 
 A child class inherits accessible methods from the parent.
 
@@ -1330,7 +1357,7 @@ class Driver extends Test {
 }
 ```
 
-### Remember
+#### Remember
 
 ```text
 super()          → parent constructor
@@ -1339,7 +1366,7 @@ super.method()   → parent method
 
 ---
 
-## 12. `Driver extends Test` Example
+### 12. `Driver extends Test` Example
 
 ```java
 class Test {
@@ -1375,7 +1402,7 @@ class Driver extends Test {
 }
 ```
 
-### Flow
+#### Flow
 
 ```text
 new Driver()
@@ -1397,17 +1424,17 @@ parent method executes
 
 ---
 
-## 13. Java Comments / Documentation
+### 13. Java Comments / Documentation
 
 Comments help other developers understand code without reading every line.
 
-### Single-line comment
+#### Single-line comment
 
 ```java
 // This creates a user object
 ```
 
-### Multi-line comment
+#### Multi-line comment
 
 ```java
 /*
@@ -1415,7 +1442,7 @@ Comments help other developers understand code without reading every line.
 */
 ```
 
-### JavaDoc
+#### JavaDoc
 
 ```java
 /**
@@ -1429,7 +1456,7 @@ JavaDoc is useful for documenting classes and methods.
 
 ---
 
-# Quick Revision
+### Quick Revision
 
 ```text
 Constructor
@@ -1460,7 +1487,7 @@ Child class
 → Specific fields / behavior
 ```
 
-## Most Important
+### Most Important
 
 ```text
 this()  = SAME CLASS
@@ -1468,11 +1495,11 @@ super() = PARENT CLASS
 ```
 
 ---
-# Java Constructors
+## Java Constructors — Extended Notes and Practice
 
 This repository contains Java practice and notes on **Constructors, Constructor Chaining, `this()`, and `super()`**.
 
-## Topics Covered
+### Topics Covered
 
 - What is a Constructor?
 - Constructor creation and initialization
@@ -1489,11 +1516,11 @@ This repository contains Java practice and notes on **Constructors, Constructor 
 
 ---
 
-## 1. What is a Constructor?
+### 1. What is a Constructor?
 
 A constructor is used to **create an object and initialize its state**.
 
-### Rules
+#### Rules
 
 - Constructor name must be the same as the class name.
 - Constructor does not have a return type.
@@ -1520,7 +1547,7 @@ Test t = new Test("Sudarshan", 27);
 
 ---
 
-## 2. `this()`
+### 2. `this()`
 
 `this()` is used to call another constructor of the **same class**.
 
@@ -1541,7 +1568,7 @@ class Test {
 }
 ```
 
-### Flow
+#### Flow
 
 ```text
 Test()
@@ -1553,7 +1580,7 @@ Test(String, int)
 
 ---
 
-## 3. `super()`
+### 3. `super()`
 
 `super()` is used to call the constructor of the **parent class**.
 
@@ -1575,7 +1602,7 @@ class ElectronicProduct extends Product {
 
 ---
 
-## 4. Constructor Chaining
+### 4. Constructor Chaining
 
 Constructor chaining means:
 
@@ -1588,7 +1615,7 @@ this()  → Same class constructor
 super() → Parent class constructor
 ```
 
-### Important Rule
+#### Important Rule
 
 `this()` or `super()` must be the **first statement** inside a constructor.
 
@@ -1600,7 +1627,7 @@ super();
 
 ---
 
-## 5. `this` vs `super`
+### 5. `this` vs `super`
 
 | `this` | `super` |
 |---|---|
@@ -1608,7 +1635,7 @@ super();
 | `this()` → same class constructor | `super()` → parent constructor |
 | `this.name` → current object's variable | `super.name` → parent variable |
 
-### Easy Memory
+#### Easy Memory
 
 ```text
 this  → SAME
@@ -1617,7 +1644,7 @@ super → PARENT
 
 ---
 
-## 6. Practical Use of `this()`
+### 6. Practical Use of `this()`
 
 `this()` can be used to provide **default values** through another constructor.
 
@@ -1648,11 +1675,11 @@ The default values are initialized through constructor chaining.
 
 ---
 
-## 7. Practical Use of `super()`
+### 7. Practical Use of `super()`
 
 `super()` is useful when the parent class contains **common fields** and the child class contains **specific fields**.
 
-### Parent Class
+#### Parent Class
 
 ```java
 class Product {
@@ -1669,7 +1696,7 @@ class Product {
 }
 ```
 
-### Child Class
+#### Child Class
 
 ```java
 class ElectronicProduct extends Product {
@@ -1686,7 +1713,7 @@ class ElectronicProduct extends Product {
 }
 ```
 
-### Structure
+#### Structure
 
 ```text
 Product
@@ -1700,17 +1727,17 @@ ElectronicProduct
 
 `super()` initializes the **common parent fields**, while the child constructor initializes its **specific field**.
 
-### Main Benefit
+#### Main Benefit
 
 > Avoids duplicate initialization code.
 
 ---
 
-## 8. Common vs Specific Properties
+### 8. Common vs Specific Properties
 
 Different product types can have different properties.
 
-### Electronic Product
+#### Electronic Product
 
 ```text
 name
@@ -1719,7 +1746,7 @@ productId
 warranty
 ```
 
-### Clothing Product
+#### Clothing Product
 
 ```text
 name
@@ -1733,7 +1760,7 @@ The common properties can be kept in the parent `Product` class, while specific 
 
 ---
 
-## 9. Constructor is Not Used for Updating
+### 9. Constructor is Not Used for Updating
 
 A constructor is used when **creating an object**.
 
@@ -1745,7 +1772,7 @@ To update an existing object, use a method/setter instead of trying to call the 
 
 ---
 
-## 10. Constructor Access Modifiers
+### 10. Constructor Access Modifiers
 
 Constructors follow the same access rules as other class members.
 
@@ -1769,7 +1796,7 @@ A default constructor is accessible within the same package.
 
 ---
 
-## 11. Quick Revision
+### 11. Quick Revision
 
 ```text
 Constructor
@@ -1794,9 +1821,9 @@ super = PARENT
 
 ---
 
-## 12. Interview Question
+### 12. Interview Question
 
-### What is the difference between `this()` and `super()`?
+#### What is the difference between `this()` and `super()`?
 
 **Answer:**
 
@@ -1804,7 +1831,7 @@ super = PARENT
 
 ---
 
-## Practice
+### Practice
 
 Try creating similar examples using:
 
@@ -1818,7 +1845,7 @@ The goal is to understand **why** `this()` and `super()` are used, not just memo
 
 ---
 
-## Repository Structure
+### Repository Structure
 
 ```text
 java-constructors/
@@ -1836,7 +1863,7 @@ java-constructors/
 
 ---
 
-## Key Takeaway
+### Key Takeaway
 
 ```text
 this()  → Call constructor in SAME class
@@ -1847,7 +1874,7 @@ super() → Call constructor in PARENT class
 
 ---
 
-# Debugging in Eclipse (Java)
+## Debugging in Eclipse (Java)
 
 
 **Topics covered today**
@@ -1860,9 +1887,9 @@ super() → Call constructor in PARENT class
 
 ---
 
-## Part 1: Code We Wrote in Class
+### Part 1: Code We Wrote in Class
 
-### 1.1 `Invoice` class (constructor, `this`, instance and static variables)
+#### 1.1 `Invoice` class (constructor, `this`, instance and static variables)
 
 An invoice is the bill you get by email when you place an order on Amazon. It has: amount, item name, billing address, customer ID, customer name.
 
@@ -1891,7 +1918,7 @@ public class Invoice {
 }
 ```
 
-### 1.2 `Driver` class (creates the objects)
+#### 1.2 `Driver` class (creates the objects)
 
 The `Driver` class has the `main` method. It creates objects of `Invoice`.
 
@@ -1924,7 +1951,7 @@ public class Driver {
 }
 ```
 
-### 1.3 `NotificationService` class (used to practice F5, F6, F7, F8)
+#### 1.3 `NotificationService` class (used to practice F5, F6, F7, F8)
 
 ```java
 public class NotificationService {
@@ -1949,7 +1976,7 @@ public class NotificationService {
 }
 ```
 
-### 1.4 `Driver` for NotificationService
+#### 1.4 `Driver` for NotificationService
 
 ```java
 public class Driver {
@@ -1967,7 +1994,7 @@ Only `sendNotification` is `public`, so the Driver calls only that one. The othe
 
 ---
 
-## Part 2: Constructors
+### Part 2: Constructors
 
 - A **constructor** is used to create an object of a class and set its values.
 - If you do **not** write any constructor, the **compiler adds a default constructor** for you.
@@ -1976,7 +2003,7 @@ Only `sendNotification` is `public`, so the Driver calls only that one. The othe
   - Call `new Invoice()`. If it works, the default constructor exists.
   - Add a constructor with parameters, then try `new Invoice()` again. It gives an error, so the default is gone.
 
-### What happens when Java runs `new Invoice(180000, "iPhone 18", ...)`
+#### What happens when Java runs `new Invoice(180000, "iPhone 18", ...)`
 1. Java gets memory on the **heap** for the new object.
 2. It **finds the matching constructor** (same number and type of values).
 3. The values go into the **local variables** (the parameters).
@@ -1985,7 +2012,7 @@ Only `sendNotification` is `public`, so the Driver calls only that one. The othe
 
 ---
 
-## Part 3: The `this` Keyword
+### Part 3: The `this` Keyword
 
 - `this` means **the current object**.
 - `this.amount = _amount;` means: *this object's amount = the value I received.*
@@ -1997,7 +2024,7 @@ Only `sendNotification` is `public`, so the Driver calls only that one. The othe
 
 ---
 
-## Part 4: Instance Variable vs Static Variable
+### Part 4: Instance Variable vs Static Variable
 
 | | Instance variable | Static variable |
 |---|---|---|
@@ -2022,7 +2049,7 @@ Only `sendNotification` is `public`, so the Driver calls only that one. The othe
 
 ---
 
-## Part 5: The `Object` Class
+### Part 5: The `Object` Class
 
 - If your class has **no parent**, **`Object`** is the parent by default.
 - If your class has a parent, then `Object` is the **indirect** parent (parent of the parent).
@@ -2034,14 +2061,14 @@ Only `sendNotification` is `public`, so the Driver calls only that one. The othe
 
 ---
 
-## Part 6: Debugging in Eclipse
+### Part 6: Debugging in Eclipse
 
-### Why debug?
+#### Why debug?
 - Strong fundamentals help you **get** the job.
 - Knowing how to **debug** helps you **survive and get promoted**.
 - Debug the code you write **every day**.
 
-### What is a breakpoint?
+#### What is a breakpoint?
 A **breakpoint** is a stop sign on a line of code. The program pauses there so you can look at the variables.
 
 - Double-click on the left bar of a line to add or remove a breakpoint.
@@ -2050,10 +2077,10 @@ A **breakpoint** is a stop sign on a line of code. The program pauses there so y
 - You can also remove all breakpoints from this window.
 - **Do NOT put a breakpoint on the class line.** That debugs the class loading mechanism, which we don't know yet. Put breakpoints **inside methods** and **constructors**.
 
-### How to start debugging
+#### How to start debugging
 Right-click the class with `main` > **Debug As** > **Java Application**.
 
-### The 4 keys
+#### The 4 keys
 
 | Key | Name | Simple English |
 |-----|------|----------------|
@@ -2064,13 +2091,13 @@ Right-click the class with `main` > **Debug As** > **Java Application**.
 
 These are **Eclipse** shortcuts. In IntelliJ or other editors the keys may be different, but the 4 ideas are the same: step over, step into, step return, jump to next breakpoint.
 
-### When to use which
+#### When to use which
 - **F6**: you want to move one line at a time.
 - **F8**: you have a breakpoint at line 10 and the next one at line 90. Without F8 you would press F6 about 80 times.
 - **F5**: you want to look inside a method and it has no breakpoint inside.
 - **F7**: you went inside a 100 or 200 line method with F5, and after 3 or 4 lines you see it is fine. Press F7 to go back to where it was called.
 
-### What we saw while debugging `Invoice`
+#### What we saw while debugging `Invoice`
 - Put one breakpoint in the constructor and one in `main`.
 - **F8** takes you to the constructor breakpoint.
 - The **local variables** hold the values you passed (amount 180000, iPhone 18, address, customer ID).
@@ -2079,7 +2106,7 @@ These are **Eclipse** shortcuts. In IntelliJ or other editors the keys may be di
 - Pressing **F5** on `new Invoice(...)` goes into constructor internals too (like String handling), so a breakpoint in the constructor is easier.
 - With two invoice objects you can see **separate values** for each (180000 and 5000).
 
-### What we saw while debugging `NotificationService`
+#### What we saw while debugging `NotificationService`
 - **F6** to move to the next line.
 - **F5** to go inside a method (`sendNotification`).
 - Do not press F5 on `System.out.println(...)`. It is Java's own code and has no problem.
@@ -2087,7 +2114,7 @@ These are **Eclipse** shortcuts. In IntelliJ or other editors the keys may be di
 - **F8** to jump to the next breakpoint.
 - **F7** to come back to `main` and continue from there.
 
-### Real-life example the trainer gave
+#### Real-life example the trainer gave
 - A customer says, "I'm unable to place an order" or "I'm not getting WhatsApp messages".
 - Reading the code alone does not tell you the cause. You need to see the **data**.
 - You reproduce the problem, put a breakpoint, and look at the variables and the flow.
@@ -2096,7 +2123,7 @@ These are **Eclipse** shortcuts. In IntelliJ or other editors the keys may be di
 
 ---
 
-## Part 7: Problems Students Faced in Class
+### Part 7: Problems Students Faced in Class
 
 | Problem | Cause | Fix |
 |---------|-------|-----|
@@ -2110,7 +2137,7 @@ These are **Eclipse** shortcuts. In IntelliJ or other editors the keys may be di
 
 ---
 
-## Quick Cheat Sheet
+### Quick Cheat Sheet
 
 ```
 F5 = Step Into   (go inside)
@@ -2123,16 +2150,16 @@ Start debugging   = Right-click > Debug As > Java Application
 All breakpoints   = Window > Show View > Breakpoints
 ```
 
-## Practice Given in Class
+### Practice Given in Class
 1. Write the `NotificationService` and `Driver` classes and practice F5, F6, F7, F8.
 2. Compare static vs instance variables (about 5 to 7 minutes).
 3. Try the default constructor test.
 4. Debug something every day.
 
 ---
-# Control Flow: if, else, else if
+## Control Flow: if, else, else if
 
-## What is control flow?
+### What is control flow?
 Your program **decides what to do based on a condition**, just like in life.
 *If fare is less than 5000, book flight. Else, go by train.*
 
@@ -2141,7 +2168,7 @@ Your program **decides what to do based on a condition**, just like in life.
 
 ---
 
-## 1. `if`
+### 1. `if`
 Code runs **only if** the condition is true.
 
 ```java
@@ -2164,7 +2191,7 @@ public class Booking {
 
 ---
 
-## 2. `if` and `else`
+### 2. `if` and `else`
 Do **this** or do **that**. Only one of them runs.
 
 ```java
@@ -2180,7 +2207,7 @@ if (numberOfPassengers > 6) {
 
 ---
 
-## 3. `else if` (many conditions)
+### 3. `else if` (many conditions)
 Use it when you have **more than two choices**. Java checks from top to bottom and runs **only the first one that is true**.
 
 ```java
@@ -2224,14 +2251,14 @@ public class Driver {
 
 ---
 
-## Debugging tip from today
+### Debugging tip from today
 Select a condition, press **Ctrl + Shift + I** (Inspect) in debug mode. It shows **true or false**.
 
 Keys used again: **F5** go inside, **F6** next line.
 
 ---
 
-## Small points the trainer mentioned
+### Small points the trainer mentioned
 - **Non-static method** = works on an object's data (example: fund transfer).
 - **Static method** = just takes inputs and gives an output (example: interest calculation).
 - Write **comments** in your code.
@@ -2240,7 +2267,7 @@ Keys used again: **F5** go inside, **F6** next line.
 
 ---
 
-## Task: Make My Trip Discount
+### Task: Make My Trip Discount
 
 | Fare | Discount |
 |------|----------|
@@ -2258,15 +2285,15 @@ Keys used again: **F5** go inside, **F6** next line.
 **Extra practice:** make a GST slab example (like Amazon or Flipkart) using `if`, `else if`, `else`.
 ---
 
-# Arrays and Loops 
+## Arrays and Loops
 
 Topics, in order: **Array → for loop → while loop → do while → break / continue / return** (plus the Scanner basics needed for `while` practice).
 
 ---
 
-# PART 1: ARRAY
+### PART 1: ARRAY
 
-## What is an array?
+#### What is an array?
 A **container (bucket)** that stores **many values of the same type** under one name.
 
 - Same type only: `int`, `String`, `User`, `Invoice`, and so on.
@@ -2274,7 +2301,7 @@ A **container (bucket)** that stores **many values of the same type** under one 
 - **Why use it?** Everything is grouped as **one unit**, so it is **easy to use and easy to pass around**.
   Real example: a bank finds 1000 customers who did not maintain the minimum balance and keeps them in one array.
 
-## Key facts (very common interview questions)
+#### Key facts (very common interview questions)
 | Fact | Meaning |
 |------|---------|
 | **Fixed size** | The size is decided when you create the array. It **cannot grow or shrink** later |
@@ -2285,7 +2312,7 @@ A **container (bucket)** that stores **many values of the same type** under one 
 | **`length`** | Gives the size. It is an **attribute**, so **no brackets**: `arr.length` |
 | **Read time** | **O(1)**. Java jumps straight to the index and does not scan one by one |
 
-## Create and use an array
+#### Create and use an array
 ```java
 public class ArrayDemo {
     public static void main(String[] args) {
@@ -2322,7 +2349,7 @@ cities[2] = "Mumbai";
 
 > `int[]` is a **1D array**. A 2D array has two sets of brackets.
 
-## Array of objects
+#### Array of objects
 You can store **your own class objects** in an array.
 
 ```java
@@ -2356,9 +2383,9 @@ public class Driver {
 
 ---
 
-# PART 2: LOOPS
+### PART 2: LOOPS
 
-## Why loops?
+#### Why loops?
 To **repeat the same logic again and again** without writing it again and again.
 Example: checking "is number greater than 21" for 1000 numbers. You write the logic **once** and the loop repeats it.
 
@@ -2370,7 +2397,7 @@ Example: checking "is number greater than 21" for 1000 numbers. You write the lo
 
 ---
 
-## 2.1 `for` loop
+#### 2.1 `for` loop
 
 ```java
 for (int i = 0; i < 10; i++) {
@@ -2384,7 +2411,7 @@ for (int i = 0; i < 10; i++) {
 | `i < 10` | **Condition** | Boundary. Checked **every time** |
 | `i++` | **Update** | Change `i` after every round |
 
-### Order of execution (interview favourite)
+##### Order of execution (interview favourite)
 ```
 Initialization (once)
    ↓
@@ -2398,11 +2425,11 @@ back to Condition check
 ```
 `i` ends at 10, the condition becomes false, and the loop exits. That is why the output stops at 9.
 
-### When to use `for`?
+##### When to use `for`?
 **When you know the input size before starting** (the maximum rounds are fixed).
 Examples: an array of 7 cities, 10,000 orders in a list.
 
-### Loop through an array (find cities starting with "S")
+##### Loop through an array (find cities starting with "S")
 ```java
 String[] cities = {"Bangalore", "Chennai", "Surat", "Mumbai",
                    "Srinagar", "Shimla", "Delhi"};
@@ -2419,7 +2446,7 @@ Output: `Surat`, `Srinagar`, `Shimla`
 - `startsWith("S")` returns `true` or `false`.
 - `equals()` is used to compare two Strings.
 
-### Practice task: SBI Bank customers
+##### Practice task: SBI Bank customers
 Find the customers whose **balance is less than 2000**.
 1. Make a `Customer` class with name, balance and mobile number, plus a constructor.
 2. In `Driver`, create about 10 customers and store them in an **array**.
@@ -2429,7 +2456,7 @@ Rules from the trainer: follow Java naming rules, keep **separate classes** (do 
 
 ---
 
-## 2.2 Scanner basics (needed for `while` practice)
+#### 2.2 Scanner basics (needed for `while` practice)
 
 `Scanner` reads input from the keyboard **while the program runs**.
 
@@ -2480,7 +2507,7 @@ Fix: add an **extra `sc.nextLine()`** after `nextInt()` to consume it.
 
 ---
 
-## 2.3 `while` loop
+#### 2.3 `while` loop
 
 ```java
 int number = 0;
@@ -2493,11 +2520,11 @@ while (number < max) {
 ```
 Runs **as long as the condition is true**. The condition is checked **before** each round.
 
-### When to use `while`?
+##### When to use `while`?
 When you **do not know how many times** it will run.
 Examples: a game where the user keeps guessing, reading a file while someone else is still writing to it.
 
-### Lucky number game (the class example)
+##### Lucky number game (the class example)
 ```java
 Scanner sc = new Scanner(System.in);
 int luckyNumber = 30;      // between 0 and 100
@@ -2517,7 +2544,7 @@ sc.close();
 ```
 The program does **not know** how many rounds it will take. A lucky user wins in 1 round, an unlucky one takes many. So `while` is the right choice.
 
-### for vs while (interview answer)
+##### for vs while (interview answer)
 > **for**: the number of rounds is **fixed and known** before the loop starts.
 > **while**: the number of rounds is **not fixed** and depends on the data or the user.
 
@@ -2525,7 +2552,7 @@ The program does **not know** how many rounds it will take. A lucky user wins in
 
 ---
 
-## 2.4 `do while` loop
+#### 2.4 `do while` loop
 
 ```java
 int input = 5;
@@ -2544,9 +2571,9 @@ Even though `5 > 10` is **false**, the body ran **once**.
 
 ---
 
-## 2.5 `break`, `continue`, `return`
+#### 2.5 `break`, `continue`, `return`
 
-### `break`: stop the whole loop
+##### `break`: stop the whole loop
 Use it when your work is **already done**, so you don't waste time going to the end.
 
 ```java
@@ -2564,7 +2591,7 @@ System.out.println("Bangalore present: " + found);
 Why? With 1 lakh cities, if "Bangalore" is at position 300, there is no need to check the other 99,700.
 Example: you are sent to buy a newspaper and the first shop has it. You don't visit all 10 shops.
 
-### `continue`: skip only this round
+##### `continue`: skip only this round
 Jump to the **next** round and skip the rest of the loop body.
 
 ```java
@@ -2582,7 +2609,7 @@ for (int i = 0; i < numbers.length; i++) {
 System.out.println(product);       // 10 * 5 * 4 = 200
 ```
 
-### `return`: leave the whole method
+##### `return`: leave the whole method
 Exits the **method** itself (and sends back a value if the method has a return type).
 
 | Keyword | What it does |
@@ -2593,7 +2620,7 @@ Exits the **method** itself (and sends back a value if the method has a return t
 
 ---
 
-# QUICK INTERVIEW Q&A
+### QUICK INTERVIEW Q&A
 
 **1. What is an array?**
 A fixed-size container that holds elements of the **same type** in continuous memory, accessed by index.
@@ -2636,7 +2663,7 @@ Use `break` once you find the first match.
 
 ---
 
-# CHEAT SHEET
+### CHEAT SHEET
 
 ```java
 // Array
@@ -2663,7 +2690,7 @@ return;     // exit method
 
 ---
 
-# PRACTICE LIST (from class)
+### PRACTICE LIST (from class)
 1. Create an `int` array of 5 and print by index. Create a `String` array of cities.
 2. Store 3 to 5 objects of your own class (Account, Invoice, User) in an array.
 3. Print 0 to 9 using `for`. Debug it to see the order.
@@ -2676,7 +2703,7 @@ return;     // exit method
 
 ---
 
-# Java Notes: Git / GitHub and the `switch` Statement
+## Java Notes: Git / GitHub and the `switch` Statement
 
 Topics, in order:
 - **Part 1:** Git and GitHub (version control, push, pull, branch, merge, conflict, pull request)
@@ -2685,14 +2712,14 @@ Topics, in order:
 
 ---
 
-# PART 1: GIT AND GITHUB
+### PART 1: GIT AND GITHUB
 
-## What is version control?
+#### What is version control?
 A tool that **tracks every change** made to your code, so you can see the history, go back to an older version and work in a team safely.
 
 Examples: **Git** (today's standard), SVN, Bitbucket, Perforce.
 
-## What is a "version"?
+#### What is a "version"?
 Apps have version numbers, like **V2.1**, **V2.2**, **V3.0**.
 
 | Part | Name | When it changes |
@@ -2702,12 +2729,12 @@ Apps have version numbers, like **V2.1**, **V2.2**, **V3.0**.
 
 **Why it matters:** if a user reports a problem, support asks *"which version are you using?"*. 90% of users may still be on the old version, so the fix must match the version.
 
-## Why not keep code only on your computer?
+#### Why not keep code only on your computer?
 - The laptop can crash, get lost or the files can get deleted.
 - The company would lose months of work (maybe 500 Java files).
 - So everyone **uploads their work every day to a central place**: the **remote repository**.
 
-## Key words
+#### Key words
 
 | Word | Simple meaning |
 |------|---------------|
@@ -2723,11 +2750,11 @@ Apps have version numbers, like **V2.1**, **V2.2**, **V3.0**.
 | **Merge conflict** | Both sides changed the same file, so Git cannot decide, and you must fix it manually |
 | **Pull Request (PR)** / **Merge Request (MR)** | A request to move your branch's code into another branch (like `main`). Others review and approve it |
 
-## Git vs GitHub
+#### Git vs GitHub
 - **Git** = the **version control tool**.
 - **GitHub** = a **cloud platform** where repositories live. You can see commits, history, create pull requests and merge there.
 
-## Branch (with example)
+#### Branch (with example)
 - **`main` branch** = the most **stable** code.
 - Instagram example: Team 1 builds the **Reels** feature, Team 2 builds the **Ads** feature.
   Each team makes its **own branch** from `main`. They work separately, so there is **no clash**.
@@ -2736,7 +2763,7 @@ Apps have version numbers, like **V2.1**, **V2.2**, **V3.0**.
 
 > **Developers do not write code directly on `main`.** They work on their own branch and move the code to `main` through a **pull request**, after review and approval by seniors.
 
-## The Git commands from class
+#### The Git commands from class
 
 | Command | What it does |
 |---------|--------------|
@@ -2748,7 +2775,7 @@ Apps have version numbers, like **V2.1**, **V2.2**, **V3.0**.
 | `git commit -m "message"` | Save the changes **locally** with a message (`-m` = message) |
 | `git push` | Send the committed code from local to remote |
 
-### The daily flow (best practice)
+##### The daily flow (best practice)
 ```
 git status   →   git pull   →   git add .   →   git commit -m "message"   →   git push
 ```
@@ -2756,12 +2783,12 @@ git status   →   git pull   →   git add .   →   git commit -m "message"   
 **Why `git pull` first?**
 Other developers may have pushed code while you were away. You must have **all the remote code** before you push yours.
 
-### What you see
+##### What you see
 - After `git commit`, `git status` says your branch is **ahead of remote by 1 commit**. It is not on GitHub yet.
 - After `git push`, refresh GitHub and your commit shows up with your **message**.
 - In the commit history, every change has a **commit ID**. Click it to see exactly what lines were added or removed.
 
-## Push rejected (what happens)
+#### Push rejected (what happens)
 If someone changed the remote and you push without pulling:
 ```
 ! [rejected] ... failed to push some refs
@@ -2770,7 +2797,7 @@ Updates were rejected because the remote contains work that you do not have loca
 **Fix:** run `git pull` first, then push again.
 Read the message. Git tells you what to do.
 
-## Merge conflict
+#### Merge conflict
 When you pull and **the same file was changed in both places**:
 ```
 Auto-merging account.txt
@@ -2782,24 +2809,24 @@ Automatic merge failed
 2. **Keep the changes you want** (usually both) and **remove the conflict markers**.
 3. Then `git add`, `git commit`, `git push`.
 
-### Easy example (Google Drive)
+##### Easy example (Google Drive)
 One shared file. P1, P2 and P3 all download it and edit.
 - P1 uploads first. Fine.
 - P3 uploads next. P1's changes would be **overwritten**.
 - **Right way:** P3 **first gets** P1's changes, adds his own on top, then uploads. P2 does the same.
 That is exactly what a merge conflict is, and how you resolve it: **get the latest, add yours on top, then upload.**
 
-## Pull request vs push
+#### Pull request vs push
 - **Push** = your code goes to **your branch** on remote.
 - **Pull request** = ask to move your branch code **into another branch** (like `main`). 2 or 3 people review and approve, then it is merged.
 - "My PR is approved / rejected" means exactly this.
 
-## Version history and cherry-pick
+#### Version history and cherry-pick
 - Every change is recorded: who changed it, when and how many lines.
 - If a change was a mistake, you can go back to an older **stable version**.
 - You can also pick one specific commit with **cherry-pick**.
 
-## Setup steps
+#### Setup steps
 1. Create a new repository on GitHub.
 2. From your local folder, connect it to that repository (`git init`).
 3. Now your local knows its **target**.
@@ -2807,12 +2834,12 @@ That is exactly what a merge conflict is, and how you resolve it: **get the late
 
 ---
 
-# PART 2: `switch` STATEMENT
+### PART 2: `switch` STATEMENT
 
-## Why `switch`?
+#### Why `switch`?
 When you have **many conditions** (`if`, `else if`, `else if`, ...), `switch` is a **cleaner way** to write them.
 
-## Syntax
+#### Syntax
 ```java
 switch (value) {
     case 1:
@@ -2826,7 +2853,7 @@ switch (value) {
 }
 ```
 
-## Example: Find the day from a number
+#### Example: Find the day from a number
 ```java
 public class DayFinder {
 
@@ -2882,37 +2909,37 @@ public class Driver {
 | `3` | Wednesday |
 | `11` | Unknown day (goes to `default`) |
 
-## Passing the command line argument in Eclipse
+#### Passing the command line argument in Eclipse
 **Right-click the class > Run As > Run Configurations > Arguments tab > Program arguments** > type the value > Apply > Run.
 
 - `args` is a **String array**. The first value is at `args[0]`.
 - `"3"` is a **String**, so you cannot do maths on it. Use **`Integer.parseInt(args[0])`** to convert it to `int`.
 - The names in the method (`number`) can be anything. The value you pass (3) is simply copied into it.
 
-## Rules and common questions
+#### Rules and common questions
 
-### Is `break` compulsory?
+##### Is `break` compulsory?
 **Yes, in practice.** Without it you get a **wrong result**.
 
 **Why? Fall-through:**
 Without `break`, Java runs the matching case **and keeps going into the next cases** until it finds a `break`.
 Example: if `case 1` has no `break`, passing `1` runs `case 1`, then `case 2`, and so on until the next `break`. You expect "Monday" but may get "Friday".
 
-### Does `default` have to be last?
+##### Does `default` have to be last?
 **No.** It can be written anywhere, even in between.
 The common misunderstanding is that `default` is always at the end. If you put it in the middle without a `break`, the same fall-through problem happens, so **keep `break` in the right places**.
 
-### What can you switch on?
+##### What can you switch on?
 - Numbers (`int`) and also **Strings** ("you can supply string also").
 - For Strings, convert to **upper case or lower case** first so the input is uniform (`Gold`, `gold`, `GOLD`).
 
-### When to use `switch`?
+##### When to use `switch`?
 - With 1 to 3 conditions, `if / else if` is fine.
 - With **many conditions** (20 or 30 types, like different customer types), `switch` gives **better control** and the code does not become very long.
 
 ---
 
-## Task: E-commerce Discount (based on customer type)
+#### Task: E-commerce Discount (based on customer type)
 
 | Customer type | Discount |
 |---------------|----------|
@@ -2935,7 +2962,7 @@ The common misunderstanding is that `default` is always at the end. If you put i
 
 ---
 
-# PART 3: SINGLE RESPONSIBILITY PRINCIPLE (SRP)
+### PART 3: SINGLE RESPONSIBILITY PRINCIPLE (SRP)
 
 Part of the **SOLID** principles.
 
@@ -2947,7 +2974,7 @@ Part of the **SOLID** principles.
 
 ---
 
-# QUICK INTERVIEW Q&A
+### QUICK INTERVIEW Q&A
 
 **1. What is Git? What is GitHub?**
 Git is a version control tool. GitHub is a cloud platform that hosts Git repositories.
@@ -2999,7 +3026,7 @@ One class, one functionality. A class can have many methods, but they all serve 
 
 ---
 
-# CHEAT SHEET
+### CHEAT SHEET
 
 ```
 git clone <url>          get the repository
@@ -3020,7 +3047,7 @@ int n = Integer.parseInt(args[0]);   // String → int
 
 ---
 
-# PRACTICE LIST (from class)
+### PRACTICE LIST (from class)
 1. Create a GitHub repository and connect your local project to it.
 2. Do the daily flow: `status → pull → add → commit → push`.
 3. Change a file, check the commit history and the commit ID on GitHub.
@@ -3031,7 +3058,7 @@ int n = Integer.parseInt(args[0]);   // String → int
 8. Make a `switch` that takes a String and handles upper or lower case.
 
 ---
-# Java String Notes (5 Days): with Heap, SCP and Stack Diagrams
+## Java String Notes (5 Days): with Heap, SCP and Stack Diagrams
 
 **What is covered**
 1. What is a String, and why it is special
@@ -3046,7 +3073,7 @@ int n = Integer.parseInt(args[0]);   // String → int
 
 ---
 
-# 0. HOW TO READ THE DIAGRAMS
+### 0. HOW TO READ THE DIAGRAMS
 
 ```
 STACK  = small notes of your method: variable names (s1, s2 ...)
@@ -3063,14 +3090,14 @@ SCP    = a special area INSIDE the heap only for String literals.
 - A variable name like `s1` is **not** the address. The variable **holds** the address.
 - `==` compares **addresses**. Same address means `true`, different address means `false`.
 
-### Draw your own diagram in 3 steps
+##### Draw your own diagram in 3 steps
 1. Anything in **double quotes** `"..."` goes to the **SCP** (first check: is the same content already there? If yes, reuse it).
 2. `new String(...)` **always** creates a **new object in the heap**.
 3. Any "change" to a String (`concat`, `+` with variables) creates a **new object in the heap**. The old one is not touched.
 
 ---
 
-# 1. WHAT IS A STRING?
+### 1. WHAT IS A STRING?
 
 - A **sequence of characters**. Example: `M O H I T` is a String of 5 characters.
 - In Java, `String` is a **class**. So every String is an **object** of the String class.
@@ -3082,7 +3109,7 @@ You never do maths on it (`pincode = pincode + 1` makes no sense). We use a numb
 
 ---
 
-# 2. TWO WAYS TO CREATE A STRING
+### 2. TWO WAYS TO CREATE A STRING
 
 ```java
 String s1 = "Hello";               // 1) using a LITERAL
@@ -3111,9 +3138,9 @@ String s2 = new String("Hello");   // 2) using the new keyword
 
 ---
 
-# 3. PROGRAMS WITH DIAGRAMS
+### 3. PROGRAMS WITH DIAGRAMS
 
-## Program 1: Literal vs `new`
+#### Program 1: Literal vs `new`
 
 ```java
 String s1 = "Hello";
@@ -3147,7 +3174,7 @@ System.out.println(s1 == s2);   // false
 
 ---
 
-## Program 2: Same literal twice
+#### Program 2: Same literal twice
 
 ```java
 String firstName = "Kodewala";
@@ -3170,7 +3197,7 @@ System.out.println(firstName == lastName);   // true
 
 ---
 
-## Program 3: Different content and different case
+#### Program 3: Different content and different case
 
 ```java
 String a = "Kodewala";
@@ -3195,7 +3222,7 @@ String c = "kodewala";             // small k
 
 ---
 
-## Program 4: `==` vs `equals()`
+#### Program 4: `==` vs `equals()`
 
 ```java
 String s1 = "Kodewala";
@@ -3239,7 +3266,7 @@ System.out.println(s2.equals(s3));   // true
 
 ---
 
-## Program 5: `==`, `equals()` and `toString()` on your own class
+#### Program 5: `==`, `equals()` and `toString()` on your own class
 
 ```java
 class User {
@@ -3303,7 +3330,7 @@ class User {
 
 ---
 
-# 4. IMMUTABILITY
+### 4. IMMUTABILITY
 
 > **Immutable = once created, it cannot be changed.**
 > If you try to change it, you get a **new object**. The old object stays exactly as it was.
@@ -3315,7 +3342,7 @@ If you want "Kodewala" to become "Kodewala Academy", Java cannot edit the old ob
 2. **Security**: things like database URL, username and password must not be modifiable by someone else.
 3. **Thread safety**: an object that cannot change is automatically safe when many threads use it.
 
-## Program 6: `concat()` creates a new object
+#### Program 6: `concat()` creates a new object
 
 ```java
 String s = "Kodewala";
@@ -3374,7 +3401,7 @@ System.out.println(s2);             // Kodewala Academy
 
 > **Careful in loops.** Changing a String 10,000 times in a loop creates 10,000 objects. Use `StringBuilder` there (see Part 7).
 
-## Program 7: `new String` plus `concat` (interview question)
+#### Program 7: `new String` plus `concat` (interview question)
 
 ```java
 String s3 = new String("Hello");
@@ -3411,11 +3438,11 @@ Output is `Hello` because `s3` still points to the old object.
 
 ---
 
-# 5. COMPILE TIME vs RUN TIME (`+` operator)
+### 5. COMPILE TIME vs RUN TIME (`+` operator)
 
 The `+` operator joins Strings. Where the result goes depends on **what you are joining**.
 
-## Program 8: `+` with only literals (compile time)
+#### Program 8: `+` with only literals (compile time)
 
 ```java
 String s = "Kodewala" + " " + "Academy";
@@ -3436,7 +3463,7 @@ The **compiler** already knows all the values, so it joins them **before the pro
 ```
 **Objects created: 1** (in the SCP). Not 3 and not 4. This is called **compile time optimization** and it is a very common interview question.
 
-## Program 9: `+` with variables (run time)
+#### Program 9: `+` with variables (run time)
 
 ```java
 String s1 = "Kodewala";
@@ -3466,7 +3493,7 @@ The compiler cannot be sure what `s1` and `s2` hold at run time (they could chan
 ```
 **Objects created: 3** (2 in SCP + 1 in heap).
 
-## Program 10: Prove that the result is NOT in the SCP
+#### Program 10: Prove that the result is NOT in the SCP
 
 ```java
 String s1 = "Kodewala";
@@ -3498,7 +3525,7 @@ System.out.println(s3.equals(s4));   // true
 ```
 If the result of `s1 + s2` had gone to the SCP, `s4` would have found it and `s3 == s4` would be `true`. It is `false`, so the result was created **only in the heap**. Same content, but different addresses.
 
-### Rules table: where does it go? How many objects?
+##### Rules table: where does it go? How many objects?
 
 | Code | Where | Objects |
 |------|-------|---------|
@@ -3511,7 +3538,7 @@ If the result of `s1 + s2` had gone to the SCP, `s4` would have found it and `s3
 
 ---
 
-# 6. `intern()`: bring a heap String into the SCP
+### 6. `intern()`: bring a heap String into the SCP
 
 `intern()` says: *"Give me the SCP version of this String."*
 - If the same content is **already in the SCP**, it **returns that SCP reference**.
@@ -3519,7 +3546,7 @@ If the result of `s1 + s2` had gone to the SCP, `s4` would have found it and `s3
 
 **Why use it?** Strings made with `+` (variables) or `concat` live only in the heap. If you want to reuse the SCP copy and save memory, call `intern()`.
 
-## Program 11: `intern()` in action
+#### Program 11: `intern()` in action
 
 ```java
 String s1 = "Kodewala";
@@ -3553,7 +3580,7 @@ System.out.println(s5 == s4);        // true
 - `s3` still points to the heap object (2001). **`intern()` does not move `s3`.**
 - `s5` points to the SCP object (1003), the same as `s4`.
 
-## Program 12: You must CATCH the result of `intern()`
+#### Program 12: You must CATCH the result of `intern()`
 
 ```java
 String s3 = new String("Zebra");     // SCP "Zebra" (1001) + heap copy (2001)
@@ -3589,7 +3616,7 @@ Reason: words like `"Java"` may **already be in the SCP**, because Java's own cl
 
 ---
 
-# 7. `final` KEYWORD
+### 7. `final` KEYWORD
 
 `final` means "after this, nothing can change".
 
@@ -3602,7 +3629,7 @@ Reason: words like `"Java"` may **already be in the SCP**, because Java's own cl
 **Why is `String` a final class?**
 String works closely with memory (SCP and immutability). If someone could extend String and change its behaviour, the SCP and immutability might break. So Java made it `final`.
 
-## Program 13: `final` class, method and variable
+#### Program 13: `final` class, method and variable
 
 ```java
 final class AccountManagement { }              // nobody can extend this
@@ -3631,7 +3658,7 @@ class UpiService {
 - A `final` variable is a **constant**. Example: maximum UPI limit of 1 lakh per day.
 - `final` is **against overriding**, not against **overloading**. You can still have two methods with the same name but different number, type or order of parameters.
 
-### Naming convention (very important)
+##### Naming convention (very important)
 
 | What | Style | Example |
 |------|-------|---------|
@@ -3643,11 +3670,11 @@ If you see everything in capital letters, you know it is a constant.
 
 ---
 
-# 8. `StringBuilder` and `StringBuffer`
+### 8. `StringBuilder` and `StringBuffer`
 
 When you need to **change a String again and again**, do not use `String`. Use `StringBuilder` (or `StringBuffer`). They are **mutable** (the same object can be changed).
 
-## Program 14: `append()` changes the same object
+#### Program 14: `append()` changes the same object
 
 ```java
 StringBuilder sb = new StringBuilder("Kodewala");
@@ -3677,7 +3704,7 @@ System.out.println(sb);        // Kodewala Academy
 - There is **one** `StringBuilder` object in the heap. `append` **changes this very object**. No new object.
 - Compare: `String.concat` gave a **new** object. `StringBuilder.append` modifies the **existing** object.
 
-## Program 15: String vs StringBuilder in a loop
+#### Program 15: String vs StringBuilder in a loop
 
 **With String (3 rounds):**
 
@@ -3739,7 +3766,7 @@ for (int i = 0; i < 3; i++) {
 ```
 The same single object is modified every time. **No extra objects.**
 
-## Program 16: Real use, a dynamic SQL query generator
+#### Program 16: Real use, a dynamic SQL query generator
 
 The query changes based on the user input, so we build it with `StringBuilder`.
 
@@ -3795,7 +3822,7 @@ Memory after the method returns (the method's own `query` variable is gone from 
 ```
 Millions of users can hit this code. With `String` it would create many objects **per user**. With `StringBuilder` it is **one object per user**. Whenever you build something dynamically, use `StringBuilder` or `StringBuffer`.
 
-## Program 17: `StringBuffer`, the same in memory
+#### Program 17: `StringBuffer`, the same in memory
 
 ```java
 StringBuffer sbf = new StringBuffer("Kodewala");
@@ -3836,14 +3863,14 @@ The memory picture is **identical** to `StringBuilder`. The only difference is s
 
 ---
 
-# 9. CONSTRUCTOR, STATIC BLOCK AND INSTANCE BLOCK (Day 5)
+### 9. CONSTRUCTOR, STATIC BLOCK AND INSTANCE BLOCK (Day 5)
 
-## First line of every constructor
+#### First line of every constructor
 The **first line** of a constructor is **either `super()` or `this()`**. If you don't write it, Java adds **`super()`** (no arguments) for you.
 
 So when you create any object, the call goes **up to the `Object` class first**, then comes back down.
 
-## Program 18: What happens on `new User()`
+#### Program 18: What happens on `new User()`
 
 ```java
 class User {
@@ -3884,7 +3911,7 @@ object ready, reference stored in u
                 | +--------------------------------------------------+ |
                 +------------------------------------------------------+
 ```
-## Prerequisite = common activity
+#### Prerequisite = common activity
 A **prerequisite** is a common activity that must happen before using something. Examples: opening a database connection, loading all products when the application starts, showing the Hotstar logo.
 
 Java has two blocks for this:
@@ -3894,7 +3921,7 @@ Java has two blocks for this:
 | **Static initialization block (SIB)** | `static { ... }` | Just after the **class is loaded**, before any object | **Once** per class |
 | **Instance initialization block (IIB)** | `{ ... }` | For **every object creation**, after `super()` and before the rest of the constructor | **Every time** `new` is called |
 
-## Program 19: Static block vs instance block
+#### Program 19: Static block vs instance block
 
 ```java
 public class User {
@@ -3964,7 +3991,7 @@ Memory after both objects:
   3. Parent instance block, then parent constructor
   4. Child instance block, then child constructor
 
-## Program 20: Live user counter (real use of the instance block)
+#### Program 20: Live user counter (real use of the instance block)
 
 Requirement: show **how many users are currently active**, like Hotstar showing live viewers. Every login creates a `User` object, so **counting objects = counting users**.
 
@@ -4050,7 +4077,7 @@ Total live users: 3
 
 ---
 
-# 10. INTERVIEW QUESTIONS AND ANSWERS
+### 10. INTERVIEW QUESTIONS AND ANSWERS
 
 **1. What is a String in Java?**
 A sequence of characters, represented by an object of the `String` class. It is an **immutable, final class**, not a primitive data type.
@@ -4114,7 +4141,7 @@ Parent static, child static, parent instance block, parent constructor, child in
 
 ---
 
-# 11. QUICK CHEAT SHEET
+### 11. QUICK CHEAT SHEET
 
 ```
 "text"                  -> SCP (reuse if same content exists)
@@ -4140,7 +4167,7 @@ Order:  static block (once)  ->  super()  ->  instance block  ->  constructor bo
 
 ---
 
-# 12. PRACTICE LIST
+### 12. PRACTICE LIST
 
 1. Write Programs 1 to 5 and print `==` and `equals()` results. **Draw the diagram first**, then run and compare.
 2. Try different words (not "Java") to avoid surprises from words already in the SCP.
