@@ -9,6 +9,6 @@ public class MessageSerialize {
 		obs.writeObject(message);
 		fio.close();
 		obs.close();
+		
 	}
-
 }
